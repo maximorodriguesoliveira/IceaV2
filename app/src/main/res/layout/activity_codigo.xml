@@ -1,0 +1,56 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#239EAB">
+
+    <TextView
+        android:id="@+id/textViewInstrucao"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:textSize="20sp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:paddingHorizontal="16dp" />
+
+    <!-- EditText para digitar o código -->
+    <EditText
+        android:id="@+id/editTextCodigo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Digite o código"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:background="@drawable/edit_text_background"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Botão de confirmar -->
+    <Button
+        android:id="@+id/buttonConfirmar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirmar"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:backgroundTint="#103783"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/button_background"/>
+
+    <View
+        android:layout_width="wrap_content"
+        android:layout_height="100dp"
+        android:layout_weight="0" />
+    <Button
+        android:id="@+id/buttonSolicitarCredencial"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Solicite sua credencial"
+        android:layout_marginBottom="0dp"/>
+
+</LinearLayout>

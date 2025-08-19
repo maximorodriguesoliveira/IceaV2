@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#71C3F7">
+
+    <!-- Campo de busca -->
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/search_view_reg"
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:queryHint="Buscar..."
+        android:background="@drawable/rounded_background"/>
+
+    <!-- Lista de hinos -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view_reg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

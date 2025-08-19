@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_foreground"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.IceaV2"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.IceaV2">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.example.iceav2.Melodia"/>
+        <activity android:name="com.example.iceav2.Igrejas"/>
+        <activity android:name="com.example.iceav2.EstatutoMenu" />
+        <activity android:name="com.example.iceav2.Regimento" />
+        <activity android:name="com.example.iceav2.Credenciais" />
+        <activity android:name="com.example.iceav2.Agenda"/>
+        <activity android:name="com.example.iceav2.HinosMenu" />
+        <activity android:name="com.example.iceav2.LetraHino" />
+        <activity android:name="com.example.iceav2.Congregacao" />
+        <activity android:name="com.example.iceav2.Estatuto" />
+        <activity android:name="com.example.iceav2.RegimentoMenu" />
+        <activity android:name="com.example.iceav2.CodigoCredencial" />
+        <activity android:name="com.example.iceav2.EticaMenu" />
+        <activity android:name="com.example.iceav2.Etica" />
+        <activity android:name="com.example.iceav2.Cifra" />
+    </application>
+
+</manifest>

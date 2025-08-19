@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#71C3F7"
+    android:padding="16dp">
+    <!-- Campo de busca -->
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/search_view"
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:queryHint="Buscar hino..."
+        android:iconifiedByDefault="false"
+        android:background="@drawable/rounded_background" />
+
+    <Spinner
+        android:id="@+id/spinner_tipo"
+        android:layout_width="375dp"
+        android:layout_height="25dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="15dp"
+        android:spinnerMode = "dropdown"
+        android:textColor="@android:color/white"
+        android:background="@drawable/rounded_background"/>
+
+    <!-- Lista de hinos -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>
